@@ -1,0 +1,6 @@
+{
+  "name": "Portal Institucional OIES",
+  "description": "Portal institucional para organización iberoamericana de educación superior, con programas, proyectos, investigación y transmisiones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
